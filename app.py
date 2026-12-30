@@ -1083,7 +1083,7 @@ with st.sidebar:
 
 if st.session_state.page == "Dashboard":
 
-    st.title("Welcome to ResuMetric 👋")
+    st.title("Welcome to ResumeIQ 👋")
 
     st.write(
         "Your intelligent AI-powered resume analysis workspace."
