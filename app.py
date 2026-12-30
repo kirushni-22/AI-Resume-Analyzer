@@ -998,7 +998,7 @@ def render_complete_results():
 
 with st.sidebar:
 
-    st.markdown("# 🧠 ResumeIQv")
+    st.markdown("# 🧠 ResumeIQ")
 
     st.caption(
         "AI Resume Intelligence Platform"
