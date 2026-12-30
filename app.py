@@ -18,7 +18,7 @@ from modules.pdf_report import generate_report
 # =========================================================
 
 st.set_page_config(
-    page_title="ResuMetric | AI Resume Analyzer",
+    page_title="ResumeIQ | AI Resume Analyzer",
     page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -998,7 +998,7 @@ def render_complete_results():
 
 with st.sidebar:
 
-    st.markdown("# 🧠 ResuMetric")
+    st.markdown("# 🧠 ResumeIQv")
 
     st.caption(
         "AI Resume Intelligence Platform"
