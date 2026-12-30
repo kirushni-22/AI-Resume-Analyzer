@@ -12,3 +12,8 @@ numpy
 matplotlib
 
 reportlab
+
+# Generated files
+*.pdf
+__pycache__/
+*.pyc
